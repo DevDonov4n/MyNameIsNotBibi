@@ -85,3 +85,28 @@ Evitar:
 - usar imagens ou histórias pessoais sem consentimento e avaliação de risco.
 
 O objetivo é denunciar violações documentadas sem perder precisão, contexto ou respeito às pessoas afetadas.
+
+
+## 6. Atualização editorial — 8 de dezembro de 2026
+
+A formulação pública deve refletir as informações disponíveis até esta data:
+
+- A investigação do The Guardian e Zan Times, publicada em 12 de novembro e atualizada em 1º de dezembro, atribuiu a profissionais de saúde e pacientes relatos de instruções verbais em Balkh para usar “Bibi” em lugar dos nomes de pacientes. A atualização do Guardian esclarece que a informação se baseou em entrevistas conduzidas pela Zan Times.
+- A Afghanistan International publicou, em 1º de dezembro, relatos de ao menos seis fontes médicas que disseram que a prática ocorreu em algumas unidades. A mesma publicação registrou a negativa do Ministério da Saúde talibã.
+- A BBC Afghan publicou, em 3 de dezembro, que não encontrou evidências de uma ordem oficial ou de uma prática generalizada nos serviços consultados. Profissionais ouvidos pela BBC também apontaram que o uso de títulos honoríficos pode refletir costumes sociais anteriores.
+- A RFE/RL informou, em 3 de dezembro, que não conseguiu verificar independentemente se houve instruções e que autoridades talibãs negaram a existência de uma ordem. A reportagem também registra que “Bibi” é um tratamento honorífico, não necessariamente pejorativo, e que a ativista Lalah Osmany esclareceu não ter dito que autoridades ordenaram o uso de termos como “cabra” ou “vaca”.
+- Em 7 de dezembro, a Afghanistan International publicou relatos de quatro farmácias de Mazar-e-Sharif segundo os quais os nomes reais voltaram a aparecer nas receitas. A reportagem afirma que as instruções aparentavam ser verbais, não um decreto escrito para toda a província, e que não há evidência de aplicação uniforme em todos os hospitais.
+
+**Texto recomendado para o site:**
+
+“Reportagens e profissionais de saúde relataram que fiscais talibãs teriam orientado verbalmente algumas unidades de saúde de Balkh a substituir nomes de pacientes por termos como ‘Bibi’. As autoridades negaram a existência de uma proibição. A BBC não encontrou evidências de uma ordem oficial ou de uma prática generalizada nos serviços que investigou. Em 7 de dezembro, fontes de quatro farmácias de Mazar-e-Sharif disseram que nomes reais voltaram a aparecer nas receitas. O alcance das instruções e a extensão de qualquer mudança permanecem incertos.”
+
+### Fontes consultadas nesta atualização
+
+- The Guardian / Zan Times, 12 nov. 2026, atualizado em 1 dez.: https://www.theguardian.com/global-development/2026/nov/12/taliban-ban-male-doctors-treating-women-afghanistan
+- Afghanistan International, 1 dez. 2026: https://www.afintl.com/en/202612013091
+- BBC Afghan, 3 dez. 2026: https://www.bbc.com/news/articles/ckdd1g9135d3o
+- RFE/RL, 3 dez. 2026: https://www.rferl.org/a/afghan-women-my-name-is-not-bibi-my-name-is-not-bibi-social-media-campaign/33912714.html
+- Afghanistan International, 7 dez. 2026: https://www.afintl.com/en/202612078833
+- UNESCO / UNICEF, 4 nov. 2026: https://www.unicef.org/afghanistan/press-releases/more-half-primary-school-age-children-afghanistan-outside-formal-education-unesco
+- ONU Mulheres Brasil, 30 nov. 2026: https://brasil.unwomen.org/pt-br/stories/noticia/2026/11/briefing-de-imprensa-afeganistao
