@@ -20,4 +20,4 @@ Acesse http://localhost:3000.
 - Atualizar conteúdos quando surgirem novas informações ou correções.
 - Evitar detalhes que possam colocar pessoas em risco.
 
-Consulte [content/fact-check.md](content/fact-check.md) para a base factual e as ressalvas editoriais.
+Consulte [content/fact-check.md](content/fact-check.md) para a base factual e as ressalvas editoriais. A revisão de 8 de dezembro de 2026 diferencia relatos locais, negativas oficiais, checagens independentes e atualizações posteriores.
