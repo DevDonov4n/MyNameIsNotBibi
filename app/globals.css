@@ -684,3 +684,26 @@ footer {
   border-top-color: rgba(99, 134, 172, .35);
   color: #FFF9EB;
 }
+
+
+/* Imagens editoriais nos cards de notícias */
+.news-card { padding: 0; overflow: hidden; }
+.news-image {
+  position: relative; width: 100%; aspect-ratio: 16 / 9;
+  overflow: hidden; background: rgba(99, 134, 172, .18);
+}
+.news-image img {
+  display: block; width: 100%; height: 100%; object-fit: cover;
+  transition: transform .5s ease;
+}
+.news-card:hover .news-image img { transform: scale(1.035); }
+.news-image span {
+  position: absolute; right: 8px; bottom: 8px;
+  max-width: calc(100% - 16px); padding: 4px 7px;
+  border-radius: 4px; background: rgba(0, 0, 0, .8);
+  color: #FFF9EB; font: 10px/1.3 "Roboto", sans-serif;
+}
+.news-card-content {
+  display: flex; flex: 1; flex-direction: column; padding: 20px;
+}
+@media (prefers-reduced-motion: reduce) { .news-image img { transition: none; } }
