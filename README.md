@@ -1,23 +1,15 @@
-# Meu nome não é Bibi
+# Meu nome não é Bibi (Next.js)
 
-Campanha independente de conscientização sobre identidade, dignidade e os direitos das mulheres e meninas no Afeganistão sob as autoridades de facto do Talibã.
+Rodar:
 
-## Stack
-- Next.js App Router · React · TypeScript
-- CSS responsivo e Lucide React
+    npm install
+    npm run dev
 
-## Executar localmente
-```bash
-npm install
-npm run dev
-```
-Acesse http://localhost:3000.
+Abra http://localhost:3000
 
-## Princípios editoriais
-- Diferenciar fatos documentados, relatos jornalísticos, declarações oficiais e interpretações.
-- Informar datas, locais e fontes.
-- Não apresentar denúncias localizadas como decretos nacionais sem evidência.
-- Atualizar conteúdos quando surgirem novas informações ou correções.
-- Evitar detalhes que possam colocar pessoas em risco.
+O vídeo fica em `public/scrub.mp4` (já otimizado: todo frame é keyframe, para a rolagem não engasgar).
+Para usar outro vídeo, reencode assim:
 
-Consulte [content/fact-check.md](content/fact-check.md) para a base factual e as ressalvas editoriais. A revisão de 8 de dezembro de 2026 diferencia relatos locais, negativas oficiais, checagens independentes e atualizações posteriores.
+    ffmpeg -i original.mp4 -an -vf scale=854:-2 -c:v libx264 -g 1 -crf 30 -pix_fmt yuv420p -movflags +faststart public/scrub.mp4
+
+Deploy: `npm run build` e `npm start`, ou suba o repositório na Vercel.
