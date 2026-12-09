@@ -35,7 +35,9 @@ export default function Timeline() {
       <i ref={fillRef} />
       {timeline.map((e) => (
         <div key={e.year} className={"ev reveal" + (e.now ? " now" : "")}>
-          <div className="yr">{e.year}</div><h3>{e.title}</h3><p>{e.text}</p>
+          <div className="yr">{e.year}</div>
+          <h3>{e.title}</h3>
+          <p>{e.text}</p>
         </div>
       ))}
     </div>
