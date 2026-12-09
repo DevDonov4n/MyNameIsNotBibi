@@ -1,4 +1,4 @@
- :root{--bg:#000;--fg:#f2ede4;--mut:#a69f93;--acc:#d9a441;--card:#141311;--line:#2a2724;
+:root{--bg:#000;--fg:#f2ede4;--mut:#a69f93;--acc:#d9a441;--card:#141311;--line:#2a2724;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
@@ -6,6 +6,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Georgia,"Times 
 h1,h2,h3,.sans{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+/* HERO */
 #hero{height:420vh;position:relative}
 .stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#000}
 video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -17,6 +18,7 @@ video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .say small{display:block;margin-top:10px;font:14px/1.4 system-ui,sans-serif;color:var(--mut)}
 .hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);text-align:center;font:12px system-ui,sans-serif;color:var(--mut);letter-spacing:.15em;text-transform:uppercase;transition:opacity .4s}
 .bar{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);width:0}
+/* SECTIONS */
 section.s{padding:72px 0;border-top:1px solid var(--line)}
 .eyebrow{font:600 12px/1 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);margin:0 0 14px}
 h2{font-size:clamp(28px,7vw,44px);line-height:1.15;margin:0 0 20px}
