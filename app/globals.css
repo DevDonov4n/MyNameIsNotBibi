@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700;900&display=swap");
+
 :root {
   --bg: #FFF9EB;
   --fg: #112E4A;
@@ -24,12 +26,12 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--fg);
-  font: 17px/1.6 Georgia, "Times New Roman", serif;
+  font: 17px/1.6 "Roboto", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, .sans {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+h1, h2, h3, .big {
+  font-family: "Cinzel", Georgia, serif;
 }
 
 a {
@@ -484,7 +486,7 @@ footer {
 .tl-card p {
   margin: 0 0 11px;
   color: var(--fg);
-  font: 12px/1.48 system-ui, sans-serif;
+  font: 12px/1.48 "Roboto", sans-serif;
 }
 
 .tl-sources {
