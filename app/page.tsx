@@ -40,11 +40,19 @@ export default function Page() {
             <p>Mulheres afegãs dentro e fora do país estão respondendo com campanhas e protestos.</p>
             <div className="grid">
               {news.map((n) => (
-                <a className="card" key={n.url} href={n.url} target="_blank" rel="noopener">
-                  <div className="src">{n.src}</div>
-                  <h3>{n.title}</h3>
-                  <p>{n.text}</p>
-                  <div className="go">{n.cta}</div>
+                <a className="card news-card" key={n.url} href={n.url} target="_blank" rel="noopener noreferrer">
+                  {n.image && (
+                    <div className="news-image">
+                      <img src={n.image} alt={n.imageAlt ?? ""} loading="lazy" />
+                      {n.imageCredit && <span>{n.imageCredit}</span>}
+                    </div>
+                  )}
+                  <div className="news-card-content">
+                    <div className="src">{n.src}</div>
+                    <h3>{n.title}</h3>
+                    <p>{n.text}</p>
+                    <div className="go">{n.cta}</div>
+                  </div>
                 </a>
               ))}
             </div>
