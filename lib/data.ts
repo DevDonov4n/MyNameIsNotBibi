@@ -15,12 +15,43 @@ export const timeline = [
 ];
 
 export const news = [
-  { src: "RFE/RL", title: "#MyNameIsNotBibi ganha as redes", text: "Centenas de afegãs publicam seus nomes e vídeos dizendo que o nome faz parte de sua dignidade.", cta: "Ler matéria →", url: "https://www.rferl.org/a/afghan-women-my-name-is-not-bibi-my-name-is-not-bibi-social-media-campaign/33912714.html" },
-  { src: "KabulNow", title: "Atos de solidariedade em sete países", text: "Em Madrid e Bogotá, manifestantes levaram cartazes como “Meu nome é Jana, não Bibi”.", cta: "Ler matéria →", url: "https://kabulnow.com/2026/12/women-stage-solidarity-rallies-in-seven-countries-in-support-of-afghan-women/" },
-  { src: "Femena", title: "Declaração contra o apagamento de identidade", text: "A organização manifesta solidariedade às afegãs e pede atenção internacional ao caso.", cta: "Ler declaração →", url: "https://femena.net/2026/12/02/femena-statement-standing-in-solidarity-with-afghan-women-against-the-erasure-of-their-identity-and-dignity/" },
-  { src: "El País", title: "Afegãs sem nome: chamadas de “vovó” ou “cabra”", text: "A reportagem que impulsionou o debate global, com depoimentos de ativistas.", cta: "Ler reportagem →", url: "https://english.elpais.com/international/2026-11-23/afghan-women-stripped-of-their-names-are-called-granny-or-goat.html" },
-  { src: "Outlook India", title: "Checagem: o que dizem evidências e o Talibã", text: "Reúne a negativa oficial, a apuração da BBC Pashto e dados da ONU sobre restrições.", cta: "Ler checagem →", url: "https://www.outlookindia.com/amp/story/international/has-taliban-banned-womens-names-health-ministry-denial-balkh-bibi-goat-cow-granny-fact-check-vice-virtue-law-afghan-women-explained" },
-  { src: "ABC News", title: "A história por trás da notícia viral", text: "Contexto sobre o costume e a campanha #WhereIsMyName, de 2017.", cta: "Ler matéria →", url: "https://www.abc.net.au/news/2026-12-06/hack-afghanistan-womens-names-history-taliban/107448180" },
+  {
+    src: "The Guardian + Zan Times",
+    title: "Relatos sobre a retirada de nomes em serviços de saúde",
+    text: "Uma investigação reuniu relatos de pacientes e profissionais de saúde sobre orientações verbais em algumas unidades de Balkh. A apuração também contextualiza que a omissão de nomes femininos é uma prática social anterior ao retorno do Talibã.",
+    cta: "Ler investigação →",
+    url: "https://www.theguardian.com/global-development/2026/dec/09/afghanistan-taliban-women-names-erased-public-medical"
+  },
+  {
+    src: "RFE/RL · Radio Azadi",
+    title: "#MyNameIsNotBibi ganha força",
+    text: "Centenas de afegãs publicaram seus nomes e vídeos para reivindicar reconhecimento da própria identidade. A campanha também recebeu apoio em manifestações realizadas em vários países.",
+    cta: "Ler reportagem →",
+    url: "https://www.rferl.org/amp/afghan-women-my-name-is-not-bibi-my-name-is-not-bibi-social-media-campaign/33912714.html",
+    image: "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/d5dc/live/e4b8e390-ef6a-11f1-9636-ad2d671f972f.jpg",
+    imageAlt: "Profissional de saúde afegã escreve em uma prancheta ao lado de pacientes em um hospital.",
+    imageCredit: "AFP via Getty Images · BBC Afghan"
+  },
+  {
+    src: "Afghanistan International",
+    title: "O que aconteceu após a repercussão",
+    text: "Fontes médicas disseram que nomes completos voltaram a aparecer em prescrições de algumas farmácias de Mazar-e-Sharif. A publicação também relata pressão sobre profissionais de saúde para que não falassem com a imprensa.",
+    cta: "Ler atualização →",
+    url: "https://www.afintl.com/en/202612078833",
+    image: "https://i.afintl.com/images/rdk9umy0/production/a0668457fa149c1d7c855cb8516bf336f615a20e-1080x1350.jpg?auto=format&fit=max&h=576&q=58&rect=1%2C0%2C1078%2C1350&w=460",
+    imageAlt: "Imagem publicada pela Afghanistan International na reportagem sobre registros médicos em Balkh.",
+    imageCredit: "Afghanistan International"
+  },
+  {
+    src: "BBC Afghan",
+    title: "O que foi possível confirmar — e o que não foi",
+    text: "A BBC ouviu médicos, profissionais de saúde, mulheres e autoridades. A equipe não encontrou evidência de um decreto nacional ou de uma ordem local geral em Balkh, mas contextualizou relatos individuais e práticas sociais antigas.",
+    cta: "Ler checagem →",
+    url: "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o",
+    image: "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/d5dc/live/e4b8e390-ef6a-11f1-9636-ad2d671f972f.jpg",
+    imageAlt: "Profissional de saúde afegã escreve em uma prancheta ao lado de pacientes em um hospital.",
+    imageCredit: "AFP via Getty Images · BBC Afghan"
+  }
 ];
 
 export const help = [
