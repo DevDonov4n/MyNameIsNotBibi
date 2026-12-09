@@ -27,10 +27,7 @@ export const news = [
     title: "#MyNameIsNotBibi ganha força",
     text: "Centenas de afegãs publicaram seus nomes e vídeos para reivindicar reconhecimento da própria identidade. A campanha também recebeu apoio em manifestações realizadas em vários países.",
     cta: "Ler reportagem →",
-    url: "https://www.rferl.org/amp/afghan-women-my-name-is-not-bibi-my-name-is-not-bibi-social-media-campaign/33912714.html",
-    image: "https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/d5dc/live/e4b8e390-ef6a-11f1-9636-ad2d671f972f.jpg",
-    imageAlt: "Profissional de saúde afegã escreve em uma prancheta ao lado de pacientes em um hospital.",
-    imageCredit: "AFP via Getty Images · BBC Afghan"
+    url: "https://www.rferl.org/amp/afghan-women-my-name-is-not-bibi-my-name-is-not-bibi-social-media-campaign/33912714.html"
   },
   {
     src: "Afghanistan International",
