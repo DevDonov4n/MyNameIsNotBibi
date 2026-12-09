@@ -23,6 +23,7 @@ export default function Page() {
             </div>
           </div>
         </section>
+
         <section className="s">
           <div className="wrap">
             <p className="eyebrow">Como chegamos até aqui</p>
@@ -31,6 +32,7 @@ export default function Page() {
             <Timeline />
           </div>
         </section>
+
         <section className="s">
           <div className="wrap reveal">
             <p className="eyebrow">A resposta</p>
@@ -39,27 +41,42 @@ export default function Page() {
             <div className="grid">
               {news.map((n) => (
                 <a className="card" key={n.url} href={n.url} target="_blank" rel="noopener">
-                  <div className="src">{n.src}</div><h3>{n.title}</h3><p>{n.text}</p><div className="go">{n.cta}</div>
+                  <div className="src">{n.src}</div>
+                  <h3>{n.title}</h3>
+                  <p>{n.text}</p>
+                  <div className="go">{n.cta}</div>
                 </a>
               ))}
             </div>
           </div>
         </section>
+
         <section className="s help">
           <div className="wrap reveal">
-            <p className="eyebrow">Como ajudar</p><h2>Transforme indignação em ação</h2>
+            <p className="eyebrow">Como ajudar</p>
+            <h2>Transforme indignação em ação</h2>
             <div className="grid three">
               {help.map((h) => (
                 <a className="card" key={h.url} href={h.url} target="_blank" rel="noopener">
-                  <div className="src">{h.src}</div><h3>{h.title}</h3><p>{h.text}</p><div className="go">Visitar site →</div>
+                  <div className="src">{h.src}</div>
+                  <h3>{h.title}</h3>
+                  <p>{h.text}</p>
+                  <div className="go">Visitar site →</div>
                 </a>
               ))}
             </div>
-            <ul className="act">{actions.map((a) => <li key={a.b}><b>{a.b}</b>{a.t}</li>)}</ul>
+            <ul className="act">
+              {actions.map((a) => (
+                <li key={a.b}><b>{a.b}</b>{a.t}</li>
+              ))}
+            </ul>
           </div>
         </section>
       </main>
-      <footer><div className="wrap">Página informativa, com dados de reportagens e relatórios publicados em novembro e dezembro de 2026. Os links levam a sites externos. Verifique as fontes antes de compartilhar.</div></footer>
+
+      <footer>
+        <div className="wrap">Página informativa, com dados de reportagens e relatórios publicados em novembro e dezembro de 2026. Os links levam a sites externos. Verifique as fontes antes de compartilhar.</div>
+      </footer>
     </>
   );
 }
