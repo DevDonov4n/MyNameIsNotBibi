@@ -582,3 +582,105 @@ footer {
     transition: none;
   }
 }
+
+
+/* DARK EDITORIAL SECTIONS */
+section.s {
+  background: #112E4A;
+  border-top-color: rgba(255, 249, 235, .16);
+}
+
+section.s h2,
+section.s p,
+section.s .note,
+section.s .note b,
+section.s .act li,
+section.s .act li b {
+  color: #FFF9EB;
+}
+
+section.s .eyebrow,
+section.s .stat span,
+section.s .card .src,
+section.s .card .go {
+  color: #6386AC;
+}
+
+section.s .note,
+section.s .act li {
+  background: rgba(0, 0, 0, .28);
+  border-color: rgba(99, 134, 172, .45);
+}
+
+section.s .stat,
+section.s .card {
+  background: #000000;
+  border-color: rgba(99, 134, 172, .42);
+}
+
+section.s .stat strong,
+section.s .card h3 {
+  color: #FFF9EB;
+}
+
+section.s .card p {
+  color: rgba(255, 249, 235, .78);
+}
+
+section.s .card:hover,
+section.s .card:focus-visible {
+  border-color: #6386AC;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .24);
+}
+
+section.s .tag {
+  color: #FFF9EB;
+  border-color: rgba(99, 134, 172, .5);
+}
+
+.tl-scroll,
+.tl-sticky {
+  background: #112E4A;
+}
+
+.tl-rail {
+  background: rgba(255, 249, 235, .22);
+}
+
+.tl-card {
+  background: #000000;
+  border-color: rgba(99, 134, 172, .42);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .25);
+}
+
+.tl-card h3,
+.tl-card p {
+  color: #FFF9EB;
+}
+
+.tl-era,
+.tl-sources a,
+.tl-scroll-hint {
+  color: #6386AC;
+}
+
+.tl-node {
+  background: #112E4A;
+  color: #FFF9EB;
+}
+
+.tl-item.is-active .tl-card {
+  border-color: #6386AC;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, .36);
+}
+
+.tl-item.is-active .tl-node {
+  background: #FFF9EB;
+  color: #112E4A;
+}
+
+footer {
+  background: #000000;
+  border-top-color: rgba(99, 134, 172, .35);
+  color: #FFF9EB;
+}
