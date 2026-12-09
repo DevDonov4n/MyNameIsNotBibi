@@ -61,7 +61,6 @@ export default function Hero() {
       <div className="stick">
         <video ref={videoRef} muted playsInline preload="auto" src="/scrub.mp4" />
         <div className="shade" />
-        <div className="top">Afeganistão · 2026</div>
         <div className="say">
           <p className="on" data-a="0" data-b=".28">Ela tinha um rosto.<br />Ela tinha um nome.</p>
           <p data-a=".28" data-b=".66">Aos poucos, o mundo dela foi encolhendo.</p>
