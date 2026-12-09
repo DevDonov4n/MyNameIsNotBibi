@@ -72,6 +72,17 @@ export default function Page() {
             </ul>
           </div>
         </section>
+        <section className="s purpose">
+          <div className="wrap reveal">
+            <p className="eyebrow">Por que esta página existe</p>
+            <h2>Hoje, são mulheres afegãs. Amanhã, quem será?</h2>
+            <p className="purpose-lead">O que impede que, no futuro, sejam nossas companheiras, nossas mães, nossas irmãs, nossas amigas — mulheres que fazem parte da nossa própria vida?</p>
+            <p>A distância pode fazer parecer que essa realidade não nos diz respeito. Mas direitos não são garantias eternas: precisam ser reconhecidos, protegidos e defendidos. Quando a liberdade de alguém é retirada e o mundo se acostuma a assistir em silêncio, abre-se espaço para que outras violações avancem sem resistência.</p>
+            <p>Esta página nasceu para aproximar essa realidade de quem talvez nunca tenha parado para olhar. Para informar, orientar e dar visibilidade às vozes das mulheres afegãs — sem apagar as nuances, sem transformar relatos ainda contestados em certezas e sem esquecer que, por trás de cada notícia, existem pessoas reais.</p>
+            <p className="purpose-emphasis">Ainda podemos fazer algo. Podemos buscar informação confiável, ouvir quem está vivendo essa realidade, compartilhar histórias com responsabilidade, apoiar organizações sérias e cobrar que governos e instituições não desviem o olhar.</p>
+            <p className="purpose-final">Não espere que a injustiça chegue à sua porta para reconhecer que ela importa. O nome delas importa. A liberdade delas importa. E a nossa capacidade de não permanecer em silêncio também.</p>
+          </div>
+        </section>
       </main>
 
       <footer>
